@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <meta name="description"
+        content="Professional portfolio showcasing modern web development projects, creative solutions, and innovative digital experiences.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="#about" onclick="closeMenu()">About</a></li>
+            <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+            <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="header">
+        <h1>Welcome to My Portfolio</h1>
+        <p>I'm Rahul a passionate developer creating amazing web experiences</p>
+    </header>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>Frontend Development</h3>
+                <p>HTML5, CSS3, JavaScript</p>
+            </div>
+            <div class="skill-card">
+                <h3>Backend Development</h3>
+                <p>Java, SQL</p>
+            </div>
+            <div class="skill-card">
+                <h3>Tools & Others</h3>
+                <p>Git, VS Code, Responsive Design</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="netflix1.png" alt="Project 1">
+                <div class="project-info">
+                    <h3>Project One</h3>
+                    <p>A responsive Netflix clone web page featuring a sleek UI with movie thumbnails, a hero banner,
+                        and login functionality..</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="./verify-acc.png" alt="Project 2">
+                <div class="project-info">
+                    <h3>Project Two</h3>
+                    <p>The Verify Account project is a secure authentication system designed to validate user identity
+                        during sign-up and login processes.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="./Simple-timer.png" alt="Project 3" height="1000px">
+                <div class="project-info">
+                    <h3>Project Three</h3>
+                    <p>The Simple Timer is a lightweight web application that allows users to start, pause, reset, and
+                        track time easily.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <br>
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-form">
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
